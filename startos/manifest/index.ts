@@ -5,8 +5,7 @@ export const manifest = setupManifest({
   id: 'joinmarket-ng',
   title: 'JoinMarket NG',
   license: 'MIT',
-  // TODO: confirm the publishing org with the maintainer before the first push
-  packageRepo: 'https://github.com/Start9-Community/joinmarket-ng-startos',
+  packageRepo: 'https://github.com/sudocarlos/jam-startos',
   upstreamRepo: 'https://github.com/joinmarket-ng/joinmarket-ng',
   marketingUrl: 'https://github.com/joinmarket-webui/jam',
   donationUrl: null,
